@@ -16,8 +16,8 @@ source ~/miniconda3/bin/activate anvio-9
 
 # 2 - Configure Paths [CHANGE THESE!!!]
 
-GENOME=/home/bioinfo6/scratch/09_ANVIO/SemiBin_20.fa
-OUTPUT_DIR=/home/bioinfo6/scratch/09_ANVIO/SemiBin_20_func_anno
+GENOME=/home/bioinfo6/scratch/091_ANVIO2/SemiBin_20.fa
+OUTPUT_DIR=/home/bioinfo6/scratch/091_ANVIO2
 R1=/home/bioinfo6/scratch/00_RAW_FILES/PMD001_R1.fastq.gz
 R2=/home/bioinfo6/scratch/00_RAW_FILES/PMD001_R2.fastq.gz
 SAMPLE=SemiBin_20
